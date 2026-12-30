@@ -1,0 +1,20 @@
+scope,group,homes_rating_rose,homes_rating_unchanged,matched_cells,difference_pct,homes_rating_fell,difference_rating_fell_pct,second_sales_from,second_sales_to
+england_and_wales,"England and Wales",215767,217229,7330,2.6,65593,0.6,2010,2026
+type,"Detached",41401,38323,1645,2.6,7873,0.4,2010,2026
+type,"Flat",30261,49537,1449,-0.1,23163,0.9,2010,2026
+type,"Semi-detached",67064,58991,2050,3.0,14291,0.7,2010,2026
+type,"Terraced",77041,70378,2186,3.3,20266,0.0,2010,2026
+band,"from C",5183,32921,480,-4.1,32792,0.8,2010,2026
+band,"from D",120736,160116,4310,1.8,13390,-1.8,2010,2026
+band,"from E",89150,23969,2500,4.9,135,,2010,2026
+band,"from F or G",698,223,40,7.6,0,,2010,2026
+region,"East Midlands",19371,16303,701,3.3,3832,1.8,2010,2026
+region,"East of England",26358,25972,911,2.2,8805,0.7,2010,2026
+region,"London",23991,28047,695,1.5,8660,0.2,2010,2026
+region,"North East",5334,5912,364,2.3,1307,1.7,2010,2026
+region,"North West",24117,24760,742,4.7,7146,-0.1,2010,2026
+region,"South East",46530,46412,1082,2.1,16338,0.7,2010,2026
+region,"South West",25863,25287,943,2.5,9240,0.2,2010,2026
+region,"Wales",8146,7780,487,3.1,1044,-0.2,2010,2026
+region,"West Midlands",17140,16883,707,3.4,4147,1.2,2010,2026
+region,"Yorkshire and The Humber",18917,19873,698,3.4,5074,0.8,2010,2026

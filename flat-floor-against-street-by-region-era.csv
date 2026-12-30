@@ -1,0 +1,49 @@
+region,built,floor,resales,median_against_street_pct,lower_quartile_pct,upper_quartile_pct,sales_from,sales_to
+England and Wales,Any age,Ground floor,177426,1.9,-9.0,14.1,2017-01,2026-08
+England and Wales,Any age,Upper floor,221709,-0.3,-10.8,11.0,2017-01,2026-08
+England and Wales,Any age,Top floor,169918,-2.1,-13.6,9.4,2017-01,2026-08
+England and Wales,Any age,Lower ground floor,9976,-3.7,-19.0,11.9,2017-01,2026-08
+England and Wales,Built before 1930,Ground floor,38434,4.2,-10.0,19.4,2017-01,2026-08
+England and Wales,Built before 1930,Upper floor,39537,3.1,-10.2,18.0,2017-01,2026-08
+England and Wales,Built before 1930,Top floor,34142,-4.3,-17.3,9.7,2017-01,2026-08
+England and Wales,Built before 1930,Lower ground floor,8489,-3.8,-19.1,12.0,2017-01,2026-08
+England and Wales,Built 1930 to 1982,Ground floor,43033,1.5,-9.3,13.0,2017-01,2026-08
+England and Wales,Built 1930 to 1982,Upper floor,49236,-1.9,-12.8,9.3,2017-01,2026-08
+England and Wales,Built 1930 to 1982,Top floor,46725,-2.3,-13.2,8.5,2017-01,2026-08
+England and Wales,Built 1930 to 1982,Lower ground floor,634,-5.1,-19.2,11.6,2017-01,2026-08
+England and Wales,Built 1983 on,Ground floor,95952,1.5,-8.6,12.7,2017-01,2026-08
+England and Wales,Built 1983 on,Upper floor,132936,-0.5,-10.3,9.8,2017-01,2026-08
+England and Wales,Built 1983 on,Top floor,89051,-1.4,-12.3,9.8,2017-01,2026-08
+England and Wales,Built 1983 on,Lower ground floor,853,-2.5,-16.4,11.4,2017-01,2026-08
+London,Any age,Ground floor,51820,2.4,-9.2,14.9,2017-01,2026-08
+London,Any age,Upper floor,77428,-0.5,-11.0,10.8,2017-01,2026-08
+London,Any age,Top floor,49959,-2.6,-14.1,8.8,2017-01,2026-08
+London,Any age,Lower ground floor,5114,-2.9,-17.9,12.5,2017-01,2026-08
+London,Built before 1930,Ground floor,20322,5.5,-7.3,19.6,2017-01,2026-08
+London,Built before 1930,Upper floor,20701,3.4,-8.9,17.2,2017-01,2026-08
+London,Built before 1930,Top floor,17991,-4.2,-15.9,8.5,2017-01,2026-08
+London,Built before 1930,Lower ground floor,4324,-2.8,-17.8,13.0,2017-01,2026-08
+London,Built 1930 to 1982,Ground floor,16250,1.1,-9.9,12.4,2017-01,2026-08
+London,Built 1930 to 1982,Upper floor,22135,-2.8,-13.6,8.2,2017-01,2026-08
+London,Built 1930 to 1982,Top floor,17501,-3.0,-14.0,7.6,2017-01,2026-08
+London,Built 1930 to 1982,Lower ground floor,464,-5.3,-19.3,12.5,2017-01,2026-08
+London,Built 1983 on,Ground floor,15247,0.2,-10.5,11.8,2017-01,2026-08
+London,Built 1983 on,Upper floor,34592,-0.9,-10.4,9.1,2017-01,2026-08
+London,Built 1983 on,Top floor,14467,-0.5,-11.8,10.6,2017-01,2026-08
+London,Built 1983 on,Lower ground floor,326,-1.8,-16.7,7.4,2017-01,2026-08
+Outside London,Any age,Ground floor,125606,1.8,-9.0,13.7,2017-01,2026-08
+Outside London,Any age,Upper floor,144281,-0.2,-10.7,11.1,2017-01,2026-08
+Outside London,Any age,Top floor,119959,-1.9,-13.4,9.6,2017-01,2026-08
+Outside London,Any age,Lower ground floor,4862,-4.6,-19.9,11.3,2017-01,2026-08
+Outside London,Built before 1930,Ground floor,18112,2.4,-13.1,19.3,2017-01,2026-08
+Outside London,Built before 1930,Upper floor,18836,2.7,-11.6,18.7,2017-01,2026-08
+Outside London,Built before 1930,Top floor,16151,-4.5,-19.1,11.0,2017-01,2026-08
+Outside London,Built before 1930,Lower ground floor,4165,-4.9,-20.5,10.8,2017-01,2026-08
+Outside London,Built 1930 to 1982,Ground floor,26783,1.7,-9.0,13.3,2017-01,2026-08
+Outside London,Built 1930 to 1982,Upper floor,27101,-1.2,-12.1,10.2,2017-01,2026-08
+Outside London,Built 1930 to 1982,Top floor,29224,-1.9,-12.8,9.1,2017-01,2026-08
+Outside London,Built 1930 to 1982,Lower ground floor,170,-4.9,-19.1,10.8,2017-01,2026-08
+Outside London,Built 1983 on,Ground floor,80705,1.7,-8.2,12.9,2017-01,2026-08
+Outside London,Built 1983 on,Upper floor,98344,-0.4,-10.2,10.2,2017-01,2026-08
+Outside London,Built 1983 on,Top floor,74584,-1.5,-12.5,9.6,2017-01,2026-08
+Outside London,Built 1983 on,Lower ground floor,527,-2.9,-16.4,14.2,2017-01,2026-08

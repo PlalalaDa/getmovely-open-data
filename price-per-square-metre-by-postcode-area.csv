@@ -1,0 +1,815 @@
+year,postcode_area,area_name,property_type,sales,median_gbp_per_sqm,lower_quartile,upper_quartile
+2024,AL,"St Albans",detached,586,6670,5574,7954
+2024,AL,"St Albans",flat,700,5111,4382,5960
+2024,AL,"St Albans",semi-detached,687,6216,5332,7290
+2024,AL,"St Albans",terraced,829,5952,4939,7385
+2024,B,"Birmingham",detached,2961,3738,3232,4385
+2024,B,"Birmingham",flat,2717,2564,2031,3222
+2024,B,"Birmingham",semi-detached,6234,3146,2681,3671
+2024,B,"Birmingham",terraced,5254,2644,2176,3221
+2024,BA,"Bath",detached,1434,3741,3236,4470
+2024,BA,"Bath",flat,831,3274,2500,4522
+2024,BA,"Bath",semi-detached,1611,3533,2944,4154
+2024,BA,"Bath",terraced,1737,3500,2857,4224
+2024,BB,"Blackburn",detached,1271,2746,2459,3136
+2024,BB,"Blackburn",flat,216,1727,1372,2234
+2024,BB,"Blackburn",semi-detached,1610,2267,1894,2706
+2024,BB,"Blackburn",terraced,3304,1314,986,1746
+2024,BD,"Bradford",detached,925,2991,2480,3481
+2024,BD,"Bradford",flat,548,2009,1525,2719
+2024,BD,"Bradford",semi-detached,2328,2419,1983,2903
+2024,BD,"Bradford",terraced,2486,1817,1297,2402
+2024,BH,"Bournemouth",detached,3006,4520,3910,5285
+2024,BH,"Bournemouth",flat,2236,3530,2947,4230
+2024,BH,"Bournemouth",semi-detached,1214,4139,3593,4777
+2024,BH,"Bournemouth",terraced,1002,4182,3584,4750
+2024,BL,"Bolton",detached,768,3247,2892,3634
+2024,BL,"Bolton",flat,314,2022,1696,2341
+2024,BL,"Bolton",semi-detached,1320,2745,2341,3134
+2024,BL,"Bolton",terraced,1402,2049,1667,2500
+2024,BN,"Brighton",detached,2302,4654,4045,5532
+2024,BN,"Brighton",flat,3118,4037,3198,5111
+2024,BN,"Brighton",semi-detached,2595,4526,3906,5270
+2024,BN,"Brighton",terraced,2617,4439,3663,5385
+2024,BR,"Bromley",detached,612,6059,5328,7035
+2024,BR,"Bromley",flat,938,5215,4523,5856
+2024,BR,"Bromley",semi-detached,1153,5708,5092,6463
+2024,BR,"Bromley",terraced,986,5583,4960,6369
+2024,BS,"Bristol",detached,1993,4152,3606,4827
+2024,BS,"Bristol",flat,2662,3898,3172,4750
+2024,BS,"Bristol",semi-detached,3001,3913,3400,4521
+2024,BS,"Bristol",terraced,3812,4000,3433,4639
+2024,CA,"Carlisle",detached,1161,2578,2278,2972
+2024,CA,"Carlisle",flat,264,1712,1271,2316
+2024,CA,"Carlisle",semi-detached,1434,2069,1700,2500
+2024,CA,"Carlisle",terraced,1432,1460,1144,1899
+2024,CB,"Cambridge",detached,1410,4266,3630,5057
+2024,CB,"Cambridge",flat,615,4559,3426,5625
+2024,CB,"Cambridge",semi-detached,1186,4301,3553,5255
+2024,CB,"Cambridge",terraced,1363,4417,3425,5676
+2024,CF,"Cardiff",detached,1725,3241,2727,3826
+2024,CF,"Cardiff",flat,1155,2739,2250,3250
+2024,CF,"Cardiff",semi-detached,2954,2873,2282,3492
+2024,CF,"Cardiff",terraced,4313,2171,1543,2984
+2024,CH,"Chester",detached,1727,3148,2715,3778
+2024,CH,"Chester",flat,841,2158,1695,2727
+2024,CH,"Chester",semi-detached,3022,2582,2083,3062
+2024,CH,"Chester",terraced,1800,1963,1493,2643
+2024,CM,"Chelmsford",detached,2487,4653,4098,5307
+2024,CM,"Chelmsford",flat,1526,4062,3363,4692
+2024,CM,"Chelmsford",semi-detached,2335,4609,4026,5208
+2024,CM,"Chelmsford",terraced,2066,4432,3803,5165
+2024,CO,"Colchester",detached,1886,3819,3293,4376
+2024,CO,"Colchester",flat,786,2857,2367,3349
+2024,CO,"Colchester",semi-detached,1602,3683,3173,4196
+2024,CO,"Colchester",terraced,1100,3418,2903,3969
+2024,CR,"Croydon",detached,545,5297,4676,5921
+2024,CR,"Croydon",flat,1243,4649,4000,5262
+2024,CR,"Croydon",semi-detached,892,5116,4571,5801
+2024,CR,"Croydon",terraced,1137,4948,4444,5597
+2024,CT,"Canterbury",detached,1388,4093,3592,4851
+2024,CT,"Canterbury",flat,1122,3040,2430,3673
+2024,CT,"Canterbury",semi-detached,1759,3713,3191,4320
+2024,CT,"Canterbury",terraced,1730,3270,2765,3882
+2024,CV,"Coventry",detached,2895,3670,3248,4286
+2024,CV,"Coventry",flat,1291,2705,2195,3243
+2024,CV,"Coventry",semi-detached,3418,3282,2750,3865
+2024,CV,"Coventry",terraced,3269,2793,2318,3440
+2024,CW,"Crewe",detached,1529,3192,2823,3575
+2024,CW,"Crewe",flat,287,2151,1760,2500
+2024,CW,"Crewe",semi-detached,1558,2706,2220,3154
+2024,CW,"Crewe",terraced,1027,2197,1683,2765
+2024,DA,"Dartford",detached,475,4957,4373,5656
+2024,DA,"Dartford",flat,1101,4149,3594,4835
+2024,DA,"Dartford",semi-detached,1610,5000,4393,5636
+2024,DA,"Dartford",terraced,1679,4706,4084,5416
+2024,DE,"Derby",detached,2549,3110,2755,3562
+2024,DE,"Derby",flat,459,2162,1792,3062
+2024,DE,"Derby",semi-detached,2881,2719,2250,3173
+2024,DE,"Derby",terraced,2143,2240,1770,2823
+2024,DH,"Durham",detached,819,2386,2104,2774
+2024,DH,"Durham",flat,148,1652,1297,2121
+2024,DH,"Durham",semi-detached,1195,1933,1498,2318
+2024,DH,"Durham",terraced,1304,1263,935,1690
+2024,DL,"Darlington",detached,1168,2558,2142,3000
+2024,DL,"Darlington",flat,221,1734,1311,2161
+2024,DL,"Darlington",semi-detached,1522,1984,1577,2500
+2024,DL,"Darlington",terraced,1614,1278,920,1905
+2024,DN,"Doncaster",detached,2531,2500,2164,2800
+2024,DN,"Doncaster",flat,255,1677,1406,2045
+2024,DN,"Doncaster",semi-detached,3455,1981,1653,2344
+2024,DN,"Doncaster",terraced,2055,1394,1008,1859
+2024,DT,"Dorchester",detached,820,4020,3522,4696
+2024,DT,"Dorchester",flat,496,2971,2418,3655
+2024,DT,"Dorchester",semi-detached,592,3638,3139,4143
+2024,DT,"Dorchester",terraced,821,3382,2790,3968
+2024,DY,"Dudley",detached,1105,3382,2959,3831
+2024,DY,"Dudley",flat,458,2218,1761,2716
+2024,DY,"Dudley",semi-detached,1780,2859,2419,3257
+2024,DY,"Dudley",terraced,1067,2551,2096,3099
+2024,E,"London (E)",flat,5193,7245,6048,8718
+2024,E,"London (E)",semi-detached,391,6628,5714,7650
+2024,E,"London (E)",terraced,2471,6696,5479,8000
+2024,EC,"London (EC)",flat,451,11835,10065,14209
+2024,EN,"Enfield",detached,352,5790,4957,6783
+2024,EN,"Enfield",flat,914,5000,4277,5907
+2024,EN,"Enfield",semi-detached,857,5639,4884,6567
+2024,EN,"Enfield",terraced,1089,5338,4651,6087
+2024,EX,"Exeter",detached,2547,3851,3371,4464
+2024,EX,"Exeter",flat,1013,3087,2424,3812
+2024,EX,"Exeter",semi-detached,1690,3571,3065,4068
+2024,EX,"Exeter",terraced,2240,3182,2621,3767
+2024,FY,"Blackpool",detached,853,2670,2250,3082
+2024,FY,"Blackpool",flat,476,1778,1384,2218
+2024,FY,"Blackpool",semi-detached,1786,2021,1650,2536
+2024,FY,"Blackpool",terraced,1085,1465,1150,1895
+2024,GL,"Gloucester",detached,2026,4004,3418,4733
+2024,GL,"Gloucester",flat,1077,3108,2500,3846
+2024,GL,"Gloucester",semi-detached,2341,3600,3047,4267
+2024,GL,"Gloucester",terraced,2036,3456,2838,4080
+2024,GU,"Guildford",detached,2729,5333,4683,6231
+2024,GU,"Guildford",flat,1910,4112,3438,4847
+2024,GU,"Guildford",semi-detached,2334,5082,4412,5810
+2024,GU,"Guildford",terraced,1917,4937,4228,5735
+2024,HA,"Harrow",detached,466,6616,5765,7747
+2024,HA,"Harrow",flat,950,5537,4742,6250
+2024,HA,"Harrow",semi-detached,1060,6192,5537,6965
+2024,HA,"Harrow",terraced,706,6048,5435,6821
+2024,HD,"Huddersfield",detached,570,3171,2680,3596
+2024,HD,"Huddersfield",flat,179,1974,1519,2486
+2024,HD,"Huddersfield",semi-detached,942,2564,2177,3043
+2024,HD,"Huddersfield",terraced,1110,2086,1641,2563
+2024,HG,"Harrogate",detached,586,3982,3532,4483
+2024,HG,"Harrogate",flat,357,2963,2454,3613
+2024,HG,"Harrogate",semi-detached,674,3603,3140,4083
+2024,HG,"Harrogate",terraced,517,3047,2658,3571
+2024,HP,"Hemel Hempstead",detached,1389,5408,4627,6597
+2024,HP,"Hemel Hempstead",flat,1184,4245,3586,5096
+2024,HP,"Hemel Hempstead",semi-detached,1623,5000,4343,5750
+2024,HP,"Hemel Hempstead",terraced,1536,4775,4114,5577
+2024,HR,"Hereford",detached,763,3396,2956,3830
+2024,HR,"Hereford",flat,161,2422,1969,2862
+2024,HR,"Hereford",semi-detached,564,3113,2730,3566
+2024,HR,"Hereford",terraced,440,2826,2432,3283
+2024,HU,"Hull",detached,1174,2790,2411,3182
+2024,HU,"Hull",flat,304,1865,1542,2369
+2024,HU,"Hull",semi-detached,1727,2281,1898,2705
+2024,HU,"Hull",terraced,2057,1688,1314,2120
+2024,HX,"Halifax",detached,206,3079,2560,3491
+2024,HX,"Halifax",flat,189,1922,1569,2449
+2024,HX,"Halifax",semi-detached,554,2463,2018,2849
+2024,HX,"Halifax",terraced,1003,1912,1436,2391
+2024,IG,"Ilford",detached,189,6408,5556,7258
+2024,IG,"Ilford",flat,740,5051,4415,5861
+2024,IG,"Ilford",semi-detached,509,5714,5000,6588
+2024,IG,"Ilford",terraced,969,5330,4706,6092
+2024,IP,"Ipswich",detached,2627,3470,3051,3989
+2024,IP,"Ipswich",flat,678,2693,2098,3249
+2024,IP,"Ipswich",semi-detached,2243,3211,2765,3675
+2024,IP,"Ipswich",terraced,1747,2985,2500,3560
+2024,KT,"Kingston upon Thames",detached,1402,6528,5614,7618
+2024,KT,"Kingston upon Thames",flat,1973,5513,4583,6562
+2024,KT,"Kingston upon Thames",semi-detached,1854,6288,5501,7143
+2024,KT,"Kingston upon Thames",terraced,1389,6221,5429,7063
+2024,L,"Liverpool",detached,1092,3049,2659,3441
+2024,L,"Liverpool",flat,1172,2306,1738,2930
+2024,L,"Liverpool",semi-detached,3044,2539,2079,3007
+2024,L,"Liverpool",terraced,2955,1762,1369,2342
+2024,LA,"Lancaster",detached,810,3297,2816,3781
+2024,LA,"Lancaster",flat,427,2448,1858,3023
+2024,LA,"Lancaster",semi-detached,1316,2710,2238,3208
+2024,LA,"Lancaster",terraced,1508,1972,1426,2632
+2024,LD,"Llandrindod Wells",detached,189,2917,2418,3286
+2024,LD,"Llandrindod Wells",semi-detached,104,2595,2119,3084
+2024,LD,"Llandrindod Wells",terraced,118,2304,1863,2802
+2024,LE,"Leicester",detached,3448,3358,2959,3765
+2024,LE,"Leicester",flat,589,2358,1995,2812
+2024,LE,"Leicester",semi-detached,3751,3099,2719,3487
+2024,LE,"Leicester",terraced,2488,2732,2281,3235
+2024,LL,"Llandudno",detached,1828,2810,2402,3255
+2024,LL,"Llandudno",flat,422,1930,1569,2463
+2024,LL,"Llandudno",semi-detached,1526,2387,1978,2822
+2024,LL,"Llandudno",terraced,1354,1962,1570,2426
+2024,LN,"Lincoln",detached,1510,2808,2469,3182
+2024,LN,"Lincoln",flat,139,2000,1686,2491
+2024,LN,"Lincoln",semi-detached,1014,2537,2188,2929
+2024,LN,"Lincoln",terraced,807,2083,1726,2500
+2024,LS,"Leeds",detached,1443,3785,3241,4350
+2024,LS,"Leeds",flat,1358,2745,2239,3444
+2024,LS,"Leeds",semi-detached,3492,3125,2596,3682
+2024,LS,"Leeds",terraced,2487,2528,1955,3155
+2024,LU,"Luton",detached,800,4217,3823,4675
+2024,LU,"Luton",flat,509,3311,2841,3796
+2024,LU,"Luton",semi-detached,1361,4056,3600,4562
+2024,LU,"Luton",terraced,940,3954,3372,4525
+2024,M,"Manchester",detached,896,3626,3143,4227
+2024,M,"Manchester",flat,2773,3333,2604,4119
+2024,M,"Manchester",semi-detached,3664,3318,2778,3889
+2024,M,"Manchester",terraced,3217,2758,2189,3403
+2024,ME,"Rochester (Medway)",detached,1409,4150,3667,4632
+2024,ME,"Rochester (Medway)",flat,937,3359,2870,3800
+2024,ME,"Rochester (Medway)",semi-detached,2293,4032,3571,4569
+2024,ME,"Rochester (Medway)",terraced,2780,3596,3059,4211
+2024,MK,"Milton Keynes",detached,1930,4110,3680,4558
+2024,MK,"Milton Keynes",flat,769,3259,2688,3810
+2024,MK,"Milton Keynes",semi-detached,1680,3924,3471,4471
+2024,MK,"Milton Keynes",terraced,1438,3779,3205,4412
+2024,N,"London (N)",detached,170,8032,6561,9590
+2024,N,"London (N)",flat,3403,7869,6270,9389
+2024,N,"London (N)",semi-detached,652,7009,5985,8432
+2024,N,"London (N)",terraced,1812,7263,5853,9330
+2024,NE,"Newcastle upon Tyne",detached,2403,2841,2474,3268
+2024,NE,"Newcastle upon Tyne",flat,2323,1780,1250,2356
+2024,NE,"Newcastle upon Tyne",semi-detached,4380,2274,1808,2784
+2024,NE,"Newcastle upon Tyne",terraced,4575,1901,1429,2450
+2024,NG,"Nottingham",detached,4093,3000,2620,3433
+2024,NG,"Nottingham",flat,911,2333,1897,2900
+2024,NG,"Nottingham",semi-detached,4436,2598,2166,3048
+2024,NG,"Nottingham",terraced,2861,2188,1782,2703
+2024,NN,"Northampton",detached,3154,3337,3000,3727
+2024,NN,"Northampton",flat,659,2459,2089,2917
+2024,NN,"Northampton",semi-detached,3128,3161,2747,3661
+2024,NN,"Northampton",terraced,2416,2658,2256,3238
+2024,NP,"Newport",detached,1098,3284,2867,3738
+2024,NP,"Newport",flat,282,2316,1894,2699
+2024,NP,"Newport",semi-detached,1384,2702,2187,3214
+2024,NP,"Newport",terraced,1788,1981,1584,2505
+2024,NR,"Norwich",detached,3296,3377,2961,3824
+2024,NR,"Norwich",flat,832,2773,2348,3262
+2024,NR,"Norwich",semi-detached,2469,3222,2766,3636
+2024,NR,"Norwich",terraced,2562,2890,2284,3426
+2024,NW,"London (NW)",detached,167,8175,6667,11414
+2024,NW,"London (NW)",flat,2403,8272,6452,10730
+2024,NW,"London (NW)",semi-detached,524,7176,6158,9563
+2024,NW,"London (NW)",terraced,741,8537,6494,11496
+2024,OL,"Oldham",detached,765,3148,2741,3529
+2024,OL,"Oldham",flat,199,2148,1733,2683
+2024,OL,"Oldham",semi-detached,1414,2704,2273,3158
+2024,OL,"Oldham",terraced,1948,1957,1600,2364
+2024,OX,"Oxford",detached,2001,4444,3952,5106
+2024,OX,"Oxford",flat,1129,4000,3211,4897
+2024,OX,"Oxford",semi-detached,2300,4407,3846,5039
+2024,OX,"Oxford",terraced,1854,4421,3709,5246
+2024,PE,"Peterborough",detached,4604,3036,2543,3571
+2024,PE,"Peterborough",flat,708,2375,1833,3046
+2024,PE,"Peterborough",semi-detached,3185,2817,2333,3377
+2024,PE,"Peterborough",terraced,2159,2636,2125,3265
+2024,PL,"Plymouth",detached,1664,3509,3058,4013
+2024,PL,"Plymouth",flat,848,2375,1881,3000
+2024,PL,"Plymouth",semi-detached,1912,3010,2565,3439
+2024,PL,"Plymouth",terraced,2402,2538,2088,3124
+2024,PO,"Portsmouth",detached,2515,4167,3583,4831
+2024,PO,"Portsmouth",flat,2015,2895,2362,3494
+2024,PO,"Portsmouth",semi-detached,2659,3720,3124,4390
+2024,PO,"Portsmouth",terraced,3324,3239,2771,3849
+2024,PR,"Preston",detached,1839,2845,2558,3125
+2024,PR,"Preston",flat,639,1857,1540,2226
+2024,PR,"Preston",semi-detached,2363,2429,2066,2791
+2024,PR,"Preston",terraced,1426,1861,1528,2355
+2024,RG,"Reading",detached,2406,4881,4320,5529
+2024,RG,"Reading",flat,1913,3936,3346,4531
+2024,RG,"Reading",semi-detached,2347,4709,4132,5361
+2024,RG,"Reading",terraced,2783,4493,3845,5243
+2024,RH,"Redhill",detached,1786,5134,4529,5892
+2024,RH,"Redhill",flat,1500,4047,3424,4703
+2024,RH,"Redhill",semi-detached,1789,4962,4426,5552
+2024,RH,"Redhill",terraced,1648,4758,4070,5447
+2024,RM,"Romford",detached,418,5050,4410,5917
+2024,RM,"Romford",flat,1035,4267,3672,4806
+2024,RM,"Romford",semi-detached,1640,5066,4480,5707
+2024,RM,"Romford",terraced,2092,4830,4264,5385
+2024,S,"Sheffield",detached,3165,2941,2546,3482
+2024,S,"Sheffield",flat,1176,2371,1803,3078
+2024,S,"Sheffield",semi-detached,5587,2415,1987,2924
+2024,S,"Sheffield",terraced,4030,2016,1488,2609
+2024,SA,"Swansea",detached,1789,2632,2219,3138
+2024,SA,"Swansea",flat,353,2174,1636,2826
+2024,SA,"Swansea",semi-detached,2099,2098,1698,2586
+2024,SA,"Swansea",terraced,2023,1644,1326,2090
+2024,SE,"London (SE)",detached,178,7331,5815,8882
+2024,SE,"London (SE)",flat,5627,6719,5581,8036
+2024,SE,"London (SE)",semi-detached,918,6264,5326,7873
+2024,SE,"London (SE)",terraced,2877,6593,5455,7970
+2024,SG,"Stevenage",detached,1217,4712,4118,5536
+2024,SG,"Stevenage",flat,1022,4061,3333,4833
+2024,SG,"Stevenage",semi-detached,1384,4743,4090,5469
+2024,SG,"Stevenage",terraced,1745,4467,3775,5263
+2024,SK,"Stockport",detached,1630,3920,3408,4713
+2024,SK,"Stockport",flat,892,2840,2273,3442
+2024,SK,"Stockport",semi-detached,2604,3500,2944,4071
+2024,SK,"Stockport",terraced,2466,2868,2389,3418
+2024,SL,"Slough",detached,828,5955,5240,6787
+2024,SL,"Slough",flat,1035,4909,4278,5701
+2024,SL,"Slough",semi-detached,881,5532,4889,6197
+2024,SL,"Slough",terraced,931,5521,4757,6250
+2024,SM,"Sutton",detached,232,6017,5162,6628
+2024,SM,"Sutton",flat,802,4896,4287,5530
+2024,SM,"Sutton",semi-detached,522,5840,5199,6540
+2024,SM,"Sutton",terraced,756,5938,5333,6596
+2024,SN,"Swindon",detached,1725,3810,3417,4280
+2024,SN,"Swindon",flat,752,2702,2315,3177
+2024,SN,"Swindon",semi-detached,1824,3559,3088,4048
+2024,SN,"Swindon",terraced,2030,3289,2740,3835
+2024,SO,"Southampton",detached,1975,4528,3886,5358
+2024,SO,"Southampton",flat,1600,3280,2758,3955
+2024,SO,"Southampton",semi-detached,1812,3936,3389,4573
+2024,SO,"Southampton",terraced,1876,3906,3182,4738
+2024,SP,"Salisbury",detached,941,3908,3503,4424
+2024,SP,"Salisbury",flat,383,2873,2368,3341
+2024,SP,"Salisbury",semi-detached,789,3679,3223,4188
+2024,SP,"Salisbury",terraced,834,3390,2910,3937
+2024,SR,"Sunderland",detached,361,2409,2091,2745
+2024,SR,"Sunderland",flat,187,1355,1000,2047
+2024,SR,"Sunderland",semi-detached,965,1887,1463,2396
+2024,SR,"Sunderland",terraced,1138,1208,874,1666
+2024,SS,"Southend-on-Sea",detached,1577,4430,3851,5066
+2024,SS,"Southend-on-Sea",flat,1235,3774,3189,4302
+2024,SS,"Southend-on-Sea",semi-detached,2359,4343,3788,5015
+2024,SS,"Southend-on-Sea",terraced,1457,3986,3462,4559
+2024,ST,"Stoke-on-Trent",detached,2089,3007,2655,3381
+2024,ST,"Stoke-on-Trent",flat,398,1898,1571,2390
+2024,ST,"Stoke-on-Trent",semi-detached,3043,2430,2000,2881
+2024,ST,"Stoke-on-Trent",terraced,2072,1782,1360,2282
+2024,SW,"London (SW)",detached,166,9309,7949,11303
+2024,SW,"London (SW)",flat,6297,8333,6923,10352
+2024,SW,"London (SW)",semi-detached,625,8861,7143,10460
+2024,SW,"London (SW)",terraced,3105,9122,7548,10769
+2024,SY,"Shrewsbury",detached,1447,3133,2702,3554
+2024,SY,"Shrewsbury",flat,275,2544,2054,3106
+2024,SY,"Shrewsbury",semi-detached,997,2850,2365,3355
+2024,SY,"Shrewsbury",terraced,848,2539,2025,3127
+2024,TA,"Taunton",detached,1284,3386,3017,3863
+2024,TA,"Taunton",flat,490,2449,2056,2825
+2024,TA,"Taunton",semi-detached,1285,3198,2791,3581
+2024,TA,"Taunton",terraced,1257,2849,2394,3333
+2024,TF,"Telford",detached,735,3000,2684,3371
+2024,TF,"Telford",flat,127,2098,1628,2514
+2024,TF,"Telford",semi-detached,711,2744,2385,3129
+2024,TF,"Telford",terraced,514,2321,1804,2854
+2024,TN,"Tonbridge",detached,2475,4470,3833,5268
+2024,TN,"Tonbridge",flat,1590,3537,2778,4401
+2024,TN,"Tonbridge",semi-detached,2162,4386,3752,5115
+2024,TN,"Tonbridge",terraced,1849,4203,3438,5000
+2024,TQ,"Torquay",detached,1066,3968,3361,4710
+2024,TQ,"Torquay",flat,752,2811,2236,3549
+2024,TQ,"Torquay",semi-detached,886,3452,2941,4000
+2024,TQ,"Torquay",terraced,1149,3030,2449,3701
+2024,TR,"Truro",detached,1140,4056,3475,4811
+2024,TR,"Truro",flat,454,3415,2610,4571
+2024,TR,"Truro",semi-detached,736,3581,3101,4132
+2024,TR,"Truro",terraced,1180,3289,2778,3981
+2024,TS,"Cleveland (Teesside)",detached,1863,2439,2176,2755
+2024,TS,"Cleveland (Teesside)",flat,265,1533,1146,1875
+2024,TS,"Cleveland (Teesside)",semi-detached,2835,1900,1513,2245
+2024,TS,"Cleveland (Teesside)",terraced,1997,1250,930,1750
+2024,TW,"Twickenham",detached,427,6176,5241,7835
+2024,TW,"Twickenham",flat,1799,6348,5078,7706
+2024,TW,"Twickenham",semi-detached,1299,5940,5169,7174
+2024,TW,"Twickenham",terraced,1387,6567,5531,8344
+2024,UB,"Southall",detached,151,5963,5186,7028
+2024,UB,"Southall",flat,701,4955,4342,5625
+2024,UB,"Southall",semi-detached,633,5952,5223,6597
+2024,UB,"Southall",terraced,608,5817,5173,6444
+2024,W,"London (W)",flat,3121,9444,7444,13429
+2024,W,"London (W)",semi-detached,394,8337,7220,9858
+2024,W,"London (W)",terraced,1150,8971,7521,11410
+2024,WA,"Warrington",detached,1474,3324,2864,4122
+2024,WA,"Warrington",flat,676,2602,1942,3573
+2024,WA,"Warrington",semi-detached,2486,2821,2261,3494
+2024,WA,"Warrington",terraced,1924,2000,1566,2857
+2024,WC,"London (WC)",flat,203,12400,10319,15961
+2024,WD,"Watford",detached,465,6379,5492,7203
+2024,WD,"Watford",flat,845,5137,4444,5820
+2024,WD,"Watford",semi-detached,705,5854,5194,6611
+2024,WD,"Watford",terraced,771,5513,4918,6213
+2024,WF,"Wakefield",detached,1325,2957,2558,3286
+2024,WF,"Wakefield",flat,289,1803,1426,2115
+2024,WF,"Wakefield",semi-detached,2493,2459,2028,2844
+2024,WF,"Wakefield",terraced,1729,1940,1593,2353
+2024,WN,"Wigan",detached,618,2865,2501,3169
+2024,WN,"Wigan",flat,163,1894,1429,2177
+2024,WN,"Wigan",semi-detached,1274,2390,2000,2793
+2024,WN,"Wigan",terraced,1068,1708,1429,2088
+2024,WR,"Worcester",detached,1323,3650,3263,4046
+2024,WR,"Worcester",flat,419,2692,2184,3167
+2024,WR,"Worcester",semi-detached,1166,3289,2792,3721
+2024,WR,"Worcester",terraced,808,3000,2529,3520
+2024,WS,"Walsall",detached,1148,3294,2862,3881
+2024,WS,"Walsall",flat,464,2182,1746,2746
+2024,WS,"Walsall",semi-detached,1874,2787,2341,3248
+2024,WS,"Walsall",terraced,1056,2463,2027,3043
+2024,WV,"Wolverhampton",detached,743,3271,2798,3746
+2024,WV,"Wolverhampton",flat,304,1950,1667,2350
+2024,WV,"Wolverhampton",semi-detached,1478,2648,2286,3086
+2024,WV,"Wolverhampton",terraced,830,2335,1890,2876
+2024,YO,"York",detached,2071,3182,2689,3790
+2024,YO,"York",flat,953,2905,1958,4016
+2024,YO,"York",semi-detached,2491,2965,2432,3639
+2024,YO,"York",terraced,1831,2880,2012,3587
+2025,AL,"St Albans",detached,595,6567,5460,7895
+2025,AL,"St Albans",flat,754,5000,4254,5881
+2025,AL,"St Albans",semi-detached,770,6286,5392,7484
+2025,AL,"St Albans",terraced,950,5824,4817,7143
+2025,B,"Birmingham",detached,3194,3793,3286,4407
+2025,B,"Birmingham",flat,2572,2574,2082,3103
+2025,B,"Birmingham",semi-detached,6898,3206,2770,3702
+2025,B,"Birmingham",terraced,5561,2750,2268,3333
+2025,BA,"Bath",detached,1606,3729,3239,4418
+2025,BA,"Bath",flat,814,3100,2440,4425
+2025,BA,"Bath",semi-detached,1638,3550,3044,4262
+2025,BA,"Bath",terraced,1909,3553,2895,4286
+2025,BB,"Blackburn",detached,1211,2809,2500,3199
+2025,BB,"Blackburn",flat,218,1785,1391,2245
+2025,BB,"Blackburn",semi-detached,1748,2366,1967,2785
+2025,BB,"Blackburn",terraced,3373,1430,1096,1849
+2025,BD,"Bradford",detached,1072,3037,2546,3495
+2025,BD,"Bradford",flat,403,1908,1465,2471
+2025,BD,"Bradford",semi-detached,2466,2528,2093,3000
+2025,BD,"Bradford",terraced,2782,1967,1429,2472
+2025,BH,"Bournemouth",detached,3318,4499,3929,5207
+2025,BH,"Bournemouth",flat,2108,3444,2903,4048
+2025,BH,"Bournemouth",semi-detached,1345,4162,3646,4779
+2025,BH,"Bournemouth",terraced,1120,4097,3571,4646
+2025,BL,"Bolton",detached,807,3312,2939,3717
+2025,BL,"Bolton",flat,322,2062,1797,2437
+2025,BL,"Bolton",semi-detached,1501,2848,2441,3286
+2025,BL,"Bolton",terraced,1527,2160,1842,2625
+2025,BN,"Brighton",detached,2465,4706,4044,5513
+2025,BN,"Brighton",flat,3236,4000,3143,5046
+2025,BN,"Brighton",semi-detached,2796,4490,3879,5263
+2025,BN,"Brighton",terraced,2921,4382,3594,5306
+2025,BR,"Bromley",detached,639,6328,5582,7144
+2025,BR,"Bromley",flat,1016,5236,4576,5923
+2025,BR,"Bromley",semi-detached,1246,5838,5175,6599
+2025,BR,"Bromley",terraced,1019,5769,5131,6519
+2025,BS,"Bristol",detached,2188,4286,3661,4880
+2025,BS,"Bristol",flat,2599,3953,3191,4809
+2025,BS,"Bristol",semi-detached,3388,3971,3452,4607
+2025,BS,"Bristol",terraced,4419,4044,3507,4673
+2025,CA,"Carlisle",detached,1167,2627,2294,3042
+2025,CA,"Carlisle",flat,307,1711,1316,2283
+2025,CA,"Carlisle",semi-detached,1470,2142,1757,2530
+2025,CA,"Carlisle",terraced,1533,1534,1211,1957
+2025,CB,"Cambridge",detached,1495,4185,3611,5120
+2025,CB,"Cambridge",flat,640,4630,3485,5791
+2025,CB,"Cambridge",semi-detached,1258,4269,3515,5219
+2025,CB,"Cambridge",terraced,1493,4375,3455,5675
+2025,CF,"Cardiff",detached,2041,3307,2835,3893
+2025,CF,"Cardiff",flat,1232,2763,2263,3294
+2025,CF,"Cardiff",semi-detached,3148,2930,2337,3552
+2025,CF,"Cardiff",terraced,4617,2254,1651,3091
+2025,CH,"Chester",detached,1922,3141,2716,3678
+2025,CH,"Chester",flat,908,2243,1739,2818
+2025,CH,"Chester",semi-detached,3394,2650,2174,3117
+2025,CH,"Chester",terraced,2029,2064,1596,2754
+2025,CM,"Chelmsford",detached,2745,4670,4066,5390
+2025,CM,"Chelmsford",flat,1672,4000,3301,4708
+2025,CM,"Chelmsford",semi-detached,2630,4722,4087,5443
+2025,CM,"Chelmsford",terraced,2433,4568,3922,5300
+2025,CO,"Colchester",detached,2113,3851,3352,4396
+2025,CO,"Colchester",flat,736,2847,2356,3333
+2025,CO,"Colchester",semi-detached,1837,3692,3167,4200
+2025,CO,"Colchester",terraced,1241,3472,2941,4068
+2025,CR,"Croydon",detached,627,5288,4704,5910
+2025,CR,"Croydon",flat,1234,4590,3964,5192
+2025,CR,"Croydon",semi-detached,935,5233,4678,5827
+2025,CR,"Croydon",terraced,1274,5080,4444,5641
+2025,CT,"Canterbury",detached,1629,4125,3590,4738
+2025,CT,"Canterbury",flat,1173,2976,2403,3621
+2025,CT,"Canterbury",semi-detached,1951,3754,3252,4301
+2025,CT,"Canterbury",terraced,1958,3256,2753,3918
+2025,CV,"Coventry",detached,2890,3718,3269,4335
+2025,CV,"Coventry",flat,1213,2727,2226,3362
+2025,CV,"Coventry",semi-detached,3683,3318,2805,3917
+2025,CV,"Coventry",terraced,3438,2864,2377,3522
+2025,CW,"Crewe",detached,1835,3248,2857,3668
+2025,CW,"Crewe",flat,286,2294,1890,2666
+2025,CW,"Crewe",semi-detached,1752,2798,2357,3220
+2025,CW,"Crewe",terraced,1170,2329,1777,2857
+2025,DA,"Dartford",detached,550,5069,4417,5769
+2025,DA,"Dartford",flat,1035,4177,3571,4847
+2025,DA,"Dartford",semi-detached,1919,5085,4492,5732
+2025,DA,"Dartford",terraced,1859,4755,4102,5482
+2025,DE,"Derby",detached,3072,3162,2800,3602
+2025,DE,"Derby",flat,445,2162,1730,2556
+2025,DE,"Derby",semi-detached,3203,2740,2297,3182
+2025,DE,"Derby",terraced,2206,2270,1806,2881
+2025,DH,"Durham",detached,906,2467,2168,2768
+2025,DH,"Durham",flat,175,1567,1259,1939
+2025,DH,"Durham",semi-detached,1358,1991,1602,2345
+2025,DH,"Durham",terraced,1380,1349,1006,1772
+2025,DL,"Darlington",detached,1273,2520,2121,2923
+2025,DL,"Darlington",flat,223,1792,1335,2194
+2025,DL,"Darlington",semi-detached,1576,2076,1685,2607
+2025,DL,"Darlington",terraced,1584,1381,975,1959
+2025,DN,"Doncaster",detached,2875,2524,2190,2886
+2025,DN,"Doncaster",flat,248,1649,1314,2047
+2025,DN,"Doncaster",semi-detached,3763,2045,1726,2419
+2025,DN,"Doncaster",terraced,2167,1451,1071,1900
+2025,DT,"Dorchester",detached,952,3949,3454,4494
+2025,DT,"Dorchester",flat,478,2819,2324,3391
+2025,DT,"Dorchester",semi-detached,679,3654,3188,4113
+2025,DT,"Dorchester",terraced,977,3372,2857,3952
+2025,DY,"Dudley",detached,1347,3417,3009,3923
+2025,DY,"Dudley",flat,379,2344,1916,2760
+2025,DY,"Dudley",semi-detached,1930,2939,2543,3369
+2025,DY,"Dudley",terraced,1169,2697,2228,3216
+2025,E,"London (E)",flat,5094,7222,6023,8627
+2025,E,"London (E)",semi-detached,418,6716,5661,7884
+2025,E,"London (E)",terraced,2644,6897,5556,8333
+2025,EC,"London (EC)",flat,296,10863,9458,12500
+2025,EN,"Enfield",detached,500,5731,5119,6668
+2025,EN,"Enfield",flat,973,5070,4271,5833
+2025,EN,"Enfield",semi-detached,969,5739,5000,6635
+2025,EN,"Enfield",terraced,1160,5426,4750,6284
+2025,EX,"Exeter",detached,2726,3780,3267,4348
+2025,EX,"Exeter",flat,912,3063,2425,3721
+2025,EX,"Exeter",semi-detached,1743,3507,3038,4000
+2025,EX,"Exeter",terraced,2413,3187,2612,3759
+2025,FY,"Blackpool",detached,897,2703,2286,3148
+2025,FY,"Blackpool",flat,466,1708,1391,2188
+2025,FY,"Blackpool",semi-detached,1890,2083,1668,2563
+2025,FY,"Blackpool",terraced,1186,1515,1176,1953
+2025,GL,"Gloucester",detached,2363,4016,3462,4765
+2025,GL,"Gloucester",flat,1182,3047,2494,3730
+2025,GL,"Gloucester",semi-detached,2678,3636,3111,4286
+2025,GL,"Gloucester",terraced,2166,3542,2937,4182
+2025,GU,"Guildford",detached,3007,5387,4720,6229
+2025,GU,"Guildford",flat,1984,4091,3373,4805
+2025,GU,"Guildford",semi-detached,2662,5152,4485,5903
+2025,GU,"Guildford",terraced,2162,5000,4252,5750
+2025,HA,"Harrow",detached,419,6737,5891,7723
+2025,HA,"Harrow",flat,1095,5720,4946,6665
+2025,HA,"Harrow",semi-detached,1105,6250,5537,6947
+2025,HA,"Harrow",terraced,777,6202,5524,6962
+2025,HD,"Huddersfield",detached,713,3155,2684,3571
+2025,HD,"Huddersfield",flat,177,2021,1610,2451
+2025,HD,"Huddersfield",semi-detached,994,2704,2258,3085
+2025,HD,"Huddersfield",terraced,1345,2212,1754,2667
+2025,HG,"Harrogate",detached,564,4056,3568,4600
+2025,HG,"Harrogate",flat,338,3104,2532,3750
+2025,HG,"Harrogate",semi-detached,663,3703,3142,4172
+2025,HG,"Harrogate",terraced,493,3117,2648,3596
+2025,HP,"Hemel Hempstead",detached,1586,5492,4706,6443
+2025,HP,"Hemel Hempstead",flat,1347,4265,3632,5000
+2025,HP,"Hemel Hempstead",semi-detached,1703,5029,4364,5705
+2025,HP,"Hemel Hempstead",terraced,1742,4929,4231,5694
+2025,HR,"Hereford",detached,744,3422,3014,3873
+2025,HR,"Hereford",flat,173,2333,2037,2778
+2025,HR,"Hereford",semi-detached,614,3070,2650,3512
+2025,HR,"Hereford",terraced,523,2843,2372,3364
+2025,HU,"Hull",detached,1256,2812,2385,3192
+2025,HU,"Hull",flat,313,1872,1483,2397
+2025,HU,"Hull",semi-detached,1944,2308,1925,2692
+2025,HU,"Hull",terraced,2157,1744,1378,2149
+2025,HX,"Halifax",detached,276,3134,2657,3577
+2025,HX,"Halifax",flat,192,1965,1599,2401
+2025,HX,"Halifax",semi-detached,603,2674,2240,3077
+2025,HX,"Halifax",terraced,1080,2024,1555,2541
+2025,IG,"Ilford",detached,226,6574,5587,7581
+2025,IG,"Ilford",flat,720,5078,4298,5814
+2025,IG,"Ilford",semi-detached,585,5765,5000,6690
+2025,IG,"Ilford",terraced,1127,5444,4766,6244
+2025,IP,"Ipswich",detached,2802,3472,3030,3955
+2025,IP,"Ipswich",flat,647,2636,2157,3269
+2025,IP,"Ipswich",semi-detached,2338,3218,2794,3651
+2025,IP,"Ipswich",terraced,1944,2954,2523,3544
+2025,KT,"Kingston upon Thames",detached,1428,6542,5615,7624
+2025,KT,"Kingston upon Thames",flat,2014,5431,4629,6445
+2025,KT,"Kingston upon Thames",semi-detached,2010,6261,5511,7222
+2025,KT,"Kingston upon Thames",terraced,1466,6296,5484,7115
+2025,L,"Liverpool",detached,1158,3162,2741,3600
+2025,L,"Liverpool",flat,1202,2330,1737,3000
+2025,L,"Liverpool",semi-detached,3253,2664,2227,3104
+2025,L,"Liverpool",terraced,3041,1962,1570,2535
+2025,LA,"Lancaster",detached,860,3282,2796,3787
+2025,LA,"Lancaster",flat,450,2312,1838,2900
+2025,LA,"Lancaster",semi-detached,1460,2679,2228,3177
+2025,LA,"Lancaster",terraced,1604,2019,1496,2692
+2025,LD,"Llandrindod Wells",detached,188,2933,2511,3378
+2025,LD,"Llandrindod Wells",semi-detached,122,2629,2177,2984
+2025,LE,"Leicester",detached,3829,3415,3012,3841
+2025,LE,"Leicester",flat,679,2323,1974,2763
+2025,LE,"Leicester",semi-detached,4178,3143,2732,3551
+2025,LE,"Leicester",terraced,2683,2808,2329,3269
+2025,LL,"Llandudno",detached,2062,2795,2397,3266
+2025,LL,"Llandudno",flat,417,1951,1611,2431
+2025,LL,"Llandudno",semi-detached,1660,2472,2054,2894
+2025,LL,"Llandudno",terraced,1506,2030,1618,2463
+2025,LN,"Lincoln",detached,1845,2804,2469,3158
+2025,LN,"Lincoln",flat,191,2000,1686,2358
+2025,LN,"Lincoln",semi-detached,1165,2597,2215,2958
+2025,LN,"Lincoln",terraced,900,2196,1798,2631
+2025,LS,"Leeds",detached,1618,3861,3327,4448
+2025,LS,"Leeds",flat,1246,2718,2234,3306
+2025,LS,"Leeds",semi-detached,3526,3229,2707,3750
+2025,LS,"Leeds",terraced,2730,2617,2062,3222
+2025,LU,"Luton",detached,762,4324,3884,4810
+2025,LU,"Luton",flat,520,3305,2778,3693
+2025,LU,"Luton",semi-detached,1577,4125,3658,4632
+2025,LU,"Luton",terraced,1139,3986,3409,4630
+2025,M,"Manchester",detached,1041,3667,3160,4303
+2025,M,"Manchester",flat,3084,3333,2599,4334
+2025,M,"Manchester",semi-detached,4011,3398,2868,4000
+2025,M,"Manchester",terraced,3408,2815,2273,3513
+2025,ME,"Rochester (Medway)",detached,1657,4263,3750,4755
+2025,ME,"Rochester (Medway)",flat,924,3289,2712,3779
+2025,ME,"Rochester (Medway)",semi-detached,2628,4167,3663,4688
+2025,ME,"Rochester (Medway)",terraced,3008,3682,3165,4308
+2025,MK,"Milton Keynes",detached,2052,4126,3687,4577
+2025,MK,"Milton Keynes",flat,775,3275,2616,3792
+2025,MK,"Milton Keynes",semi-detached,1861,4058,3538,4600
+2025,MK,"Milton Keynes",terraced,1540,3875,3333,4477
+2025,N,"London (N)",detached,187,7687,6321,9943
+2025,N,"London (N)",flat,3488,7739,6229,9375
+2025,N,"London (N)",semi-detached,762,7075,5961,8431
+2025,N,"London (N)",terraced,1980,7402,6024,9605
+2025,NE,"Newcastle upon Tyne",detached,2633,2921,2545,3348
+2025,NE,"Newcastle upon Tyne",flat,2202,1862,1342,2463
+2025,NE,"Newcastle upon Tyne",semi-detached,4833,2355,1910,2893
+2025,NE,"Newcastle upon Tyne",terraced,4720,1978,1486,2537
+2025,NG,"Nottingham",detached,4608,3046,2651,3504
+2025,NG,"Nottingham",flat,895,2231,1802,2752
+2025,NG,"Nottingham",semi-detached,4853,2649,2227,3125
+2025,NG,"Nottingham",terraced,3278,2257,1833,2786
+2025,NN,"Northampton",detached,3188,3371,3033,3782
+2025,NN,"Northampton",flat,764,2461,2082,2927
+2025,NN,"Northampton",semi-detached,3388,3204,2759,3702
+2025,NN,"Northampton",terraced,2695,2679,2288,3267
+2025,NP,"Newport",detached,1253,3250,2841,3677
+2025,NP,"Newport",flat,308,2262,1901,2750
+2025,NP,"Newport",semi-detached,1557,2778,2253,3281
+2025,NP,"Newport",terraced,2042,2025,1636,2533
+2025,NR,"Norwich",detached,3555,3385,2967,3848
+2025,NR,"Norwich",flat,887,2738,2324,3115
+2025,NR,"Norwich",semi-detached,2666,3197,2766,3661
+2025,NR,"Norwich",terraced,2695,2937,2310,3473
+2025,NW,"London (NW)",detached,162,8104,6588,10150
+2025,NW,"London (NW)",flat,2389,8205,6426,10374
+2025,NW,"London (NW)",semi-detached,505,7075,5993,9062
+2025,NW,"London (NW)",terraced,674,8218,6402,11547
+2025,OL,"Oldham",detached,807,3141,2712,3597
+2025,OL,"Oldham",flat,248,2291,1923,2842
+2025,OL,"Oldham",semi-detached,1504,2830,2390,3244
+2025,OL,"Oldham",terraced,2164,2088,1712,2538
+2025,OX,"Oxford",detached,2132,4525,3979,5238
+2025,OX,"Oxford",flat,1130,4111,3199,5088
+2025,OX,"Oxford",semi-detached,2463,4458,3890,5173
+2025,OX,"Oxford",terraced,2086,4474,3791,5296
+2025,PE,"Peterborough",detached,5064,3009,2528,3533
+2025,PE,"Peterborough",flat,711,2391,1887,3055
+2025,PE,"Peterborough",semi-detached,3481,2852,2383,3377
+2025,PE,"Peterborough",terraced,2440,2661,2134,3316
+2025,PL,"Plymouth",detached,1789,3537,2980,4074
+2025,PL,"Plymouth",flat,856,2421,1949,2988
+2025,PL,"Plymouth",semi-detached,1902,3038,2612,3500
+2025,PL,"Plymouth",terraced,2672,2592,2167,3117
+2025,PO,"Portsmouth",detached,2697,4135,3571,4750
+2025,PO,"Portsmouth",flat,1999,2931,2359,3497
+2025,PO,"Portsmouth",semi-detached,2830,3732,3171,4351
+2025,PO,"Portsmouth",terraced,3701,3259,2795,3857
+2025,PR,"Preston",detached,1916,2925,2634,3235
+2025,PR,"Preston",flat,622,1900,1595,2250
+2025,PR,"Preston",semi-detached,2644,2500,2134,2877
+2025,PR,"Preston",terraced,1589,1929,1598,2368
+2025,RG,"Reading",detached,2577,5000,4378,5640
+2025,RG,"Reading",flat,1971,3846,3258,4483
+2025,RG,"Reading",semi-detached,2565,4796,4202,5476
+2025,RG,"Reading",terraced,3021,4535,3867,5260
+2025,RH,"Redhill",detached,1890,5200,4580,5988
+2025,RH,"Redhill",flat,1639,4054,3462,4681
+2025,RH,"Redhill",semi-detached,1962,5060,4495,5706
+2025,RH,"Redhill",terraced,1940,4907,4215,5605
+2025,RM,"Romford",detached,496,5153,4524,6013
+2025,RM,"Romford",flat,1111,4337,3745,4914
+2025,RM,"Romford",semi-detached,1747,5161,4539,5822
+2025,RM,"Romford",terraced,2382,5000,4457,5567
+2025,S,"Sheffield",detached,3359,3038,2619,3571
+2025,S,"Sheffield",flat,1125,2286,1817,2865
+2025,S,"Sheffield",semi-detached,5924,2500,2065,3021
+2025,S,"Sheffield",terraced,4216,2059,1554,2677
+2025,SA,"Swansea",detached,2150,2670,2226,3160
+2025,SA,"Swansea",flat,342,2292,1733,3011
+2025,SA,"Swansea",semi-detached,2313,2200,1776,2675
+2025,SA,"Swansea",terraced,2248,1721,1379,2198
+2025,SE,"London (SE)",detached,184,7008,5984,8675
+2025,SE,"London (SE)",flat,5724,6705,5625,7964
+2025,SE,"London (SE)",semi-detached,975,6357,5407,7898
+2025,SE,"London (SE)",terraced,3106,6626,5575,8208
+2025,SG,"Stevenage",detached,1223,4785,4167,5505
+2025,SG,"Stevenage",flat,1068,4017,3408,4695
+2025,SG,"Stevenage",semi-detached,1471,4752,4091,5503
+2025,SG,"Stevenage",terraced,2030,4578,3888,5386
+2025,SK,"Stockport",detached,1803,4080,3539,4784
+2025,SK,"Stockport",flat,938,2857,2349,3400
+2025,SK,"Stockport",semi-detached,2937,3608,3047,4194
+2025,SK,"Stockport",terraced,2759,2951,2460,3483
+2025,SL,"Slough",detached,963,6009,5226,6924
+2025,SL,"Slough",flat,1033,4741,4111,5505
+2025,SL,"Slough",semi-detached,947,5583,4948,6295
+2025,SL,"Slough",terraced,977,5608,4911,6349
+2025,SM,"Sutton",detached,260,6042,5340,6908
+2025,SM,"Sutton",flat,875,5000,4388,5570
+2025,SM,"Sutton",semi-detached,566,5816,5250,6518
+2025,SM,"Sutton",terraced,745,6047,5413,6714
+2025,SN,"Swindon",detached,1979,3848,3411,4325
+2025,SN,"Swindon",flat,838,2667,2269,3163
+2025,SN,"Swindon",semi-detached,1966,3580,3117,4098
+2025,SN,"Swindon",terraced,2148,3310,2783,3856
+2025,SO,"Southampton",detached,2179,4526,3945,5300
+2025,SO,"Southampton",flat,1660,3254,2744,3889
+2025,SO,"Southampton",semi-detached,2066,4037,3441,4630
+2025,SO,"Southampton",terraced,2022,3921,3243,4697
+2025,SP,"Salisbury",detached,1044,4070,3611,4670
+2025,SP,"Salisbury",flat,444,2942,2393,3396
+2025,SP,"Salisbury",semi-detached,795,3739,3287,4197
+2025,SP,"Salisbury",terraced,829,3438,2965,3952
+2025,SR,"Sunderland",detached,413,2512,2179,2759
+2025,SR,"Sunderland",flat,185,1293,962,1600
+2025,SR,"Sunderland",semi-detached,1012,1933,1514,2405
+2025,SR,"Sunderland",terraced,1071,1292,965,1735
+2025,SS,"Southend-on-Sea",detached,1753,4493,3906,5208
+2025,SS,"Southend-on-Sea",flat,1229,3723,3156,4221
+2025,SS,"Southend-on-Sea",semi-detached,2628,4433,3882,5137
+2025,SS,"Southend-on-Sea",terraced,1648,3975,3509,4620
+2025,ST,"Stoke-on-Trent",detached,2224,3080,2705,3488
+2025,ST,"Stoke-on-Trent",flat,356,1940,1529,2368
+2025,ST,"Stoke-on-Trent",semi-detached,3231,2500,2062,2924
+2025,ST,"Stoke-on-Trent",terraced,2089,1894,1500,2391
+2025,SW,"London (SW)",detached,165,10570,8114,12229
+2025,SW,"London (SW)",flat,6415,8194,6749,10156
+2025,SW,"London (SW)",semi-detached,622,8982,7323,10653
+2025,SW,"London (SW)",terraced,3037,9252,7759,10772
+2025,SY,"Shrewsbury",detached,1450,3161,2740,3641
+2025,SY,"Shrewsbury",flat,245,2586,2012,3113
+2025,SY,"Shrewsbury",semi-detached,1174,2888,2437,3355
+2025,SY,"Shrewsbury",terraced,888,2571,2078,3098
+2025,TA,"Taunton",detached,1387,3431,3081,3873
+2025,TA,"Taunton",flat,424,2405,1933,2797
+2025,TA,"Taunton",semi-detached,1294,3239,2763,3620
+2025,TA,"Taunton",terraced,1367,2908,2439,3388
+2025,TF,"Telford",detached,849,3098,2793,3453
+2025,TF,"Telford",flat,110,2178,1626,2489
+2025,TF,"Telford",semi-detached,843,2791,2417,3161
+2025,TF,"Telford",terraced,534,2386,1853,2892
+2025,TN,"Tonbridge",detached,2701,4473,3808,5369
+2025,TN,"Tonbridge",flat,1579,3476,2742,4406
+2025,TN,"Tonbridge",semi-detached,2344,4435,3774,5176
+2025,TN,"Tonbridge",terraced,2027,4221,3368,5000
+2025,TQ,"Torquay",detached,1203,3826,3319,4492
+2025,TQ,"Torquay",flat,681,2741,2179,3406
+2025,TQ,"Torquay",semi-detached,903,3382,2859,3903
+2025,TQ,"Torquay",terraced,1208,3023,2466,3636
+2025,TR,"Truro",detached,1157,4020,3421,4680
+2025,TR,"Truro",flat,490,3272,2522,4106
+2025,TR,"Truro",semi-detached,834,3565,3012,4139
+2025,TR,"Truro",terraced,1260,3294,2808,3932
+2025,TS,"Cleveland (Teesside)",detached,1975,2483,2200,2757
+2025,TS,"Cleveland (Teesside)",flat,306,1544,1198,1973
+2025,TS,"Cleveland (Teesside)",semi-detached,3072,1972,1594,2324
+2025,TS,"Cleveland (Teesside)",terraced,2145,1279,965,1726
+2025,TW,"Twickenham",detached,460,5937,4956,7552
+2025,TW,"Twickenham",flat,1807,6039,4923,7661
+2025,TW,"Twickenham",semi-detached,1331,6048,5256,7257
+2025,TW,"Twickenham",terraced,1481,6779,5604,8457
+2025,UB,"Southall",detached,146,6117,5523,7161
+2025,UB,"Southall",flat,732,5096,4455,5849
+2025,UB,"Southall",semi-detached,670,6001,5374,6718
+2025,UB,"Southall",terraced,645,5833,5149,6576
+2025,W,"London (W)",detached,100,9684,8277,11592
+2025,W,"London (W)",flat,2937,9152,7333,12025
+2025,W,"London (W)",semi-detached,368,8375,7333,10001
+2025,W,"London (W)",terraced,1197,9302,7905,11901
+2025,WA,"Warrington",detached,1685,3462,2987,4187
+2025,WA,"Warrington",flat,723,2500,2000,3511
+2025,WA,"Warrington",semi-detached,2729,2913,2410,3642
+2025,WA,"Warrington",terraced,2173,2188,1685,3062
+2025,WC,"London (WC)",flat,144,12148,10619,14368
+2025,WD,"Watford",detached,465,6439,5658,7375
+2025,WD,"Watford",flat,764,4970,4421,5608
+2025,WD,"Watford",semi-detached,798,5990,5304,6680
+2025,WD,"Watford",terraced,837,5769,5133,6480
+2025,WF,"Wakefield",detached,1535,3059,2644,3434
+2025,WF,"Wakefield",flat,306,1846,1457,2213
+2025,WF,"Wakefield",semi-detached,2484,2528,2120,2938
+2025,WF,"Wakefield",terraced,1731,2018,1677,2436
+2025,WN,"Wigan",detached,687,2891,2555,3278
+2025,WN,"Wigan",flat,146,1889,1510,2140
+2025,WN,"Wigan",semi-detached,1375,2533,2153,2920
+2025,WN,"Wigan",terraced,1125,1769,1479,2133
+2025,WR,"Worcester",detached,1414,3677,3268,4135
+2025,WR,"Worcester",flat,427,2723,2188,3125
+2025,WR,"Worcester",semi-detached,1329,3418,2933,3871
+2025,WR,"Worcester",terraced,949,3071,2622,3579
+2025,WS,"Walsall",detached,1345,3371,2944,3929
+2025,WS,"Walsall",flat,493,2328,1900,2949
+2025,WS,"Walsall",semi-detached,2133,2903,2432,3375
+2025,WS,"Walsall",terraced,1250,2500,2046,3047
+2025,WV,"Wolverhampton",detached,859,3419,2973,3900
+2025,WV,"Wolverhampton",flat,319,2031,1667,2416
+2025,WV,"Wolverhampton",semi-detached,1629,2809,2403,3240
+2025,WV,"Wolverhampton",terraced,811,2500,2004,3000
+2025,YO,"York",detached,2309,3282,2780,3866
+2025,YO,"York",flat,888,2564,1759,3391
+2025,YO,"York",semi-detached,2645,3025,2500,3671
+2025,YO,"York",terraced,1972,2867,2025,3625
