@@ -390,10 +390,10 @@ district,greater_london,property_type,homes_sold_since_1995,homes_sold_twice_or_
 "CITY OF KINGSTON UPON HULL",no,semi-detached,16781,8408,4500,26.8,13882,6.0,3.2,10.7,7.6,11752,6.1
 "CITY OF KINGSTON UPON HULL",no,terraced,37067,20075,11956,32.3,35020,5.0,2.2,9.4,6.6,33539,5.0
 "CITY OF LONDON",yes,all,5268,2342,1655,31.4,3531,5.7,3.1,10.1,7.4,2533,5.9
-"CITY OF LONDON",yes,detached,12,1,11,91.7,1,5.3,5.3,5.3,5.3,1,5.3
+"CITY OF LONDON",yes,detached,12,1,11,91.7,1,,,,,1,
 "CITY OF LONDON",yes,flat,5185,2320,1605,31.0,3502,5.7,3.1,10.1,7.4,2508,6.0
 "CITY OF LONDON",yes,houses,83,22,50,60.2,29,4.0,2.1,13.1,7.5,25,3.9
-"CITY OF LONDON",yes,semi-detached,8,1,6,75.0,1,1.8,1.8,1.8,1.8,1,1.8
+"CITY OF LONDON",yes,semi-detached,8,1,6,75.0,1,,,,,1,
 "CITY OF LONDON",yes,terraced,63,20,33,52.4,27,4.0,2.3,13.4,7.8,23,3.9
 "CITY OF NOTTINGHAM",no,all,67969,34110,20080,29.5,56421,5.8,3.1,10.5,7.5,51848,5.7
 "CITY OF NOTTINGHAM",no,detached,11776,5133,3403,28.9,7712,6.5,3.4,11.7,8.2,7267,6.5

@@ -11,7 +11,9 @@ postcodes, no property reference numbers and no names anywhere in this pack.
 
 Snapshot date: **2 December 2026**, except the flat floor file, which is the
 CSV its page served on 21 December 2026, the day that study was published.
-Each file is, byte for byte, the CSV its study page served on its own date.
+Each file is, byte for byte, the CSV its study page served on its own date,
+with one exception: in `how-long-people-stay-by-district.csv` the year
+columns of two rows are left empty here (see that file below).
 The pages are updated when the source data is, so the site may show newer
 figures than this snapshot.
 
@@ -151,10 +153,13 @@ plus England and Wales and Greater London pooled, each with six cuts).
 | `median_years`, `lower_quartile_years`, `upper_quartile_years`, `mean_years` | the completed intervals in years (days divided by 365.25), one decimal |
 | `resale_opened_intervals`, `resale_opened_median_years` | the same count and median, leaving out intervals whose opening sale was a new build |
 
-No minimum is applied to this file, so a small district's rows can rest on
-very few sales. The two smallest are the City of London's detached and
-semi-detached rows (12 and 8 homes): one home in each has been sold twice, so
-the completed-interval columns of those two rows describe a single resale.
+In this pack a row's year columns (`median_years`, `lower_quartile_years`,
+`upper_quartile_years`, `mean_years` and `resale_opened_median_years`) are left
+empty when fewer than 10 intervals stand behind them. That applies to two rows
+only, the City of London's detached and semi-detached houses (12 and 8 homes):
+one home in each has been sold twice, so those figures would describe a single
+resale. Their counts are kept. Every other row rests on 20 or more intervals.
+The study page's own CSV still carries the two rows' year figures.
 
 ### `how-long-people-stay-cohorts.csv`
 
@@ -522,23 +527,38 @@ The council tax and rents file also carries:
 
 ### Address data
 
-HM Land Registry and the energy certificate register both publish address
-fields (address lines and postcodes) that contain Ordnance Survey and Royal
-Mail data. The Open Government Licence does not cover those fields, and
-their owners allow only limited uses of them. This pack does not contain
-them: no address line, no full postcode and no property reference number
-appears in any file, and no row is about a place smaller than a whole
-district, postcode district, postcode area, council or region. The only
-place labels are district and council names, regions, and the outward half
-or the letters of a postcode, used as the name of the group a row counts.
+HM Land Registry names the address data in Price Paid Data as these fields:
+postcode, the primary and secondary addressable object names (the house
+number or name, and the flat), street, locality, town or city, district and
+county. It was processed against Ordnance Survey's AddressBase Premium, which
+incorporates Royal Mail's PAF, and the Open Government Licence does not cover
+it. In HM Land Registry's words, "Royal Mail and Ordnance Survey permit your
+use of Address Data in the Price Paid Data: for personal and/or non-commercial
+use; to display for the purpose of providing residential property price
+information services", and any other use needs Royal Mail's agreement
+(https://www.gov.uk/government/statistical-data-sets/price-paid-data-downloads,
+read 30 December 2026). The energy certificate register's address fields
+carry Ordnance Survey and Royal Mail rights as well.
+
+No address line, no full postcode and no property reference number appears
+in any file of this pack, and no row is about a place smaller than a whole
+district, postcode district, postcode area, council or region. The only place
+labels are district and council names, regions, and the outward half or the
+letters of a postcode, used as the name of the group a row counts. District
+names and postcodes are among the fields listed above, so if you reuse a file,
+check your use of those labels against the terms quoted here.
 
 ### How to credit GetMovely
 
 > GetMovely (2026). Housing in England and Wales by district (GetMovely open
 > data), version 2026-12. https://getmovely.co.uk
 
-If you took the files from a repository that gives the record a DOI, cite
-the DOI as well. A link to the study page you used is welcome.
+The pack is also archived on Zenodo with a DOI. Cite it as:
+
+> GetMovely (2026). Housing in England and Wales by district (GetMovely open
+> data), version 2026-12. Zenodo. https://doi.org/10.5281/zenodo.24762281
+
+A link to the study page you used is welcome.
 
 ## Reproducing the figures
 
